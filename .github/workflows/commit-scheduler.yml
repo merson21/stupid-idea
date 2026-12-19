@@ -1,7 +1,7 @@
 name: Auto Commit
 on:
   schedule:
-    - cron: '28 04 * * *'
+    - cron: '12 12 * * *'
     
   workflow_dispatch:
   
